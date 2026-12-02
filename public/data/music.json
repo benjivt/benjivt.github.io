@@ -1,52 +1,42 @@
 {
   "recent": [
     {
-      "name": "Jesus Iye",
-      "artist": "Nathaniel Bassey",
-      "album": "THE RIVER",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/f6/55/fff6558c-e21a-acc4-3031-1ab5cc31b6d4/artwork.jpg/200x200bb.jpg",
-      "url": null
+      "name": "Sorry (I Had to Leave)",
+      "artist": "Olly Walker",
+      "album": "Sorry (I Had to Leave) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/2c/69/bd2c69fd-c540-2889-00d8-79505b712365/8721465222845.png/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/sorry-i-had-to-leave/1868777977?i=1868777979"
     },
     {
-      "name": "Oba Awon Oba (feat. Sunmisola Agbebi)",
-      "artist": "Joe Mettle",
-      "album": "Oba Awon Oba (feat. Sunmisola Agbebi) - EP",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/ea/02/d7ea0252-d066-1b8b-986d-f3db1ef24b97/859789259242.png/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/oba-awon-oba-feat-sunmisola-agbebi/1789694272?i=1789694274"
+      "name": "What Does It Take",
+      "artist": "Cody Wong",
+      "album": "What Does It Take - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/49/81/8e/49818e41-95ee-ca40-e5cd-7962bd6a6e88/artwork.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/what-does-it-take/1501205998?i=1501205999"
     },
     {
-      "name": "Yahweh Sabaoth",
-      "artist": "Nathaniel Bassey",
-      "album": "THE RIVER",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/f6/55/fff6558c-e21a-acc4-3031-1ab5cc31b6d4/artwork.jpg/200x200bb.jpg",
-      "url": null
+      "name": "I Need You",
+      "artist": "TWOFACED & Nikita W",
+      "album": "I Need You - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/5e/e7/a25ee7f4-de7d-44ac-b347-27c08c8b5ddf/25UM1IM54259.rgb.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/i-need-you/1845159886?i=1845159888"
     },
     {
-      "name": "Nara (feat. Travis Greene)",
-      "artist": "Tim Godfrey",
-      "album": "Nara",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6e/7d/6c/6e7d6cbc-0623-6ea0-4fa2-4a098cb078d2/859733909681_cover.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/nara-feat-travis-greene/1475227455?i=1475227459"
+      "name": "COULD BE WRONG",
+      "artist": "LOSTBOYJAY",
+      "album": "COULD BE WRONG - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6c/6c/d5/6c6cd586-e365-e8e4-d48a-89329e124e3f/22UM1IM36136.rgb.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/could-be-wrong/1656467697?i=1656467700"
     },
     {
-      "name": "Yeshua Hamashiach",
-      "artist": "Nathaniel Bassey",
-      "album": "The King Is Coming",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/35/e0/d635e0c0-de6c-e2f0-ae08-8219804f4402/859735193057_cover.jpg/200x200bb.jpg",
-      "url": null
+      "name": "Go Deep",
+      "artist": "chriz javey",
+      "album": "Go Deep - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/de/00/4fde0066-36d4-56f8-340d-f8ba36f7be09/199257390818_cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/go-deep/1809790835?i=1809790837"
     }
   ],
   "heavyRotation": [
-    {
-      "name": "Dominate - Single",
-      "artist": "Space Laces",
-      "kind": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/58/c1/ab/58c1ab66-431c-ec2b-c504-d3ca16e516bf/5056017305060.png/200x200bb.jpg",
-      "url": null,
-      "mosaic": [],
-      "trackCount": null,
-      "moreTracks": false
-    },
     {
       "name": "Tame",
       "artist": null,
@@ -55,6 +45,16 @@
       "url": "https://music.apple.com/us/playlist/tame/pl.u-mJy89y4TzgblKm5",
       "mosaic": [],
       "trackCount": 17,
+      "moreTracks": false
+    },
+    {
+      "name": "Dominate - Single",
+      "artist": "Space Laces",
+      "kind": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/58/c1/ab/58c1ab66-431c-ec2b-c504-d3ca16e516bf/5056017305060.png/200x200bb.jpg",
+      "url": null,
+      "mosaic": [],
+      "trackCount": null,
       "moreTracks": false
     },
     {
@@ -152,5 +152,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-11-30T22:39:30.850Z"
+  "updatedAt": "2026-12-02T06:59:16.492Z"
 }
