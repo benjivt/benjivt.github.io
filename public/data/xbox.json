@@ -5,6 +5,16 @@
   "avatar": "https://images-eds-ssl.xboxlive.com/image?url=wHwbXKif8cus8csoZ03RW3apWESZjav65Yncai8aRmVbSlZ3zqRpg1sdxEje_JmF9fbbNaw7w_DwgUNd_IsJn5GVBv01wA5OXrs.hhvueHxhB8gZS4n6AH762o_FJ3COFBsPcz_47sA9jh8UN1KZPLMCByeJhlJ9VkXQ8juUrA8-&format=png",
   "recent": [
     {
+      "name": "Aim Lab",
+      "lastPlayed": "2026-12-06T05:35:39.0897213Z",
+      "image": null,
+      "achievements": {
+        "earned": 0,
+        "gamerscore": 0
+      },
+      "poster": null
+    },
+    {
       "name": "Brawlhalla",
       "lastPlayed": "2026-11-28T21:11:18.8594779Z",
       "image": "https://store-images.s-microsoft.com/image/apps.48463.65958767407690020.98622844-3c98-4c9a-8967-6c15ee09f981.adf3db9a-a0f7-4d86-a27c-37393190d7e8",
@@ -27,12 +37,12 @@
     {
       "name": "Fortnite",
       "lastPlayed": "2026-11-28T05:12:34.4649748Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.31130.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.641ad74a-edd4-40c9-8049-3bb73387d09a",
+      "image": "https://store-images.s-microsoft.com/image/apps.32324.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.11a1fa31-2b09-42b0-9a41-c1b8119a3bc5",
       "achievements": {
         "earned": 0,
         "gamerscore": 0
       },
-      "poster": "https://store-images.s-microsoft.com/image/apps.52548.70702278257994163.f7265b8a-f10e-49c4-8115-73c4d800af63.a0e057ff-c216-4206-a6b9-65bfc7d54fb0"
+      "poster": "https://store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae"
     },
     {
       "name": "TrackMania Turbo",
@@ -53,17 +63,7 @@
         "gamerscore": 780
       },
       "poster": "https://store-images.s-microsoft.com/image/apps.34223.14327242010981927.a5495c37-2e09-4b3f-82a1-e015a8eb734a.ba1ba654-43f4-494c-af69-2f04015448e2"
-    },
-    {
-      "name": "High On Life 2",
-      "lastPlayed": "2026-11-07T09:18:07.4796182Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.18391.13600359535610445.83a29ac7-f121-4e17-8768-bd1631b536e6.8367f48f-6c61-4bd9-9436-f32b024e7f54",
-      "achievements": {
-        "earned": 0,
-        "gamerscore": 0
-      },
-      "poster": "https://store-images.s-microsoft.com/image/apps.24508.13600359535610445.83a29ac7-f121-4e17-8768-bd1631b536e6.f02f14c4-46aa-493a-aa6b-e1b28399f5ef"
     }
   ],
-  "updatedAt": "2026-12-03T11:41:02.875Z"
+  "updatedAt": "2026-12-06T17:56:45.482Z"
 }
