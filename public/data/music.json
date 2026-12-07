@@ -1,39 +1,39 @@
 {
   "recent": [
     {
-      "name": "What Does It Take",
-      "artist": "Cody Wong",
-      "album": "What Does It Take - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/49/81/8e/49818e41-95ee-ca40-e5cd-7962bd6a6e88/artwork.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/what-does-it-take/1501205998?i=1501205999"
+      "name": "Are We Still Young (feat. Jessi Mason)",
+      "artist": "Grant",
+      "album": "Are We Still Young (feat. Jessi Mason) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/32/10/4c3210e7-a611-1a1e-b640-d8c31bdc2336/Grant_-_Are_We_Still_Young_feat._Jessi_Mason_Art.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/are-we-still-young-feat-jessi-mason/1236297893?i=1236297906"
     },
     {
-      "name": "Sorry (I Had to Leave)",
-      "artist": "Olly Walker",
-      "album": "Sorry (I Had to Leave) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/2c/69/bd2c69fd-c540-2889-00d8-79505b712365/8721465222845.png/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/sorry-i-had-to-leave/1868777977?i=1868777979"
+      "name": "Galaxies",
+      "artist": "Protostar",
+      "album": "Galaxies - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e3/62/0a/e3620a93-fe90-e3d5-59ce-997ea85672aa/703980548011.png/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/galaxies/1504806719?i=1504806720"
     },
     {
-      "name": "Magalenha",
-      "artist": "Bruno Guerrini",
-      "album": "RIO Carnaval (Selection of Brasilian Sambas for Carnival)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e2/72/98/e2729816-dfbb-29da-16d1-6e9eba9a1c20/cover.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/magalenha/1670572609?i=1670573635"
+      "name": "Still",
+      "artist": "Glacier",
+      "album": "Rocket League X Monstercat Vol. 7",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/90/f2/1f/90f21fb7-7d0e-4b87-9e36-6253b17e74e4/703980551486.png/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/still/1529963142?i=1529963151"
     },
     {
-      "name": "Carneval en Rio (Radio Version)",
-      "artist": "Carrilio",
-      "album": "Brasil P'ra Dançar",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3d/2b/53/3d2b53a6-95b8-d9df-e7ac-1e652b479a90/888002415578.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/carneval-en-rio-radio-version/656644017?i=656644562"
+      "name": "Chasing Clouds",
+      "artist": "Bad Computer & Danyka Nadeau",
+      "album": "Chasing Clouds - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/ed/89/afed89b2-4692-9a0d-6881-12027cca7758/703980548691.png/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/chasing-clouds/1514234833?i=1514234834"
     },
     {
-      "name": "Samba de Janeiro (Radio Edit)",
-      "artist": "Bellini",
-      "album": "Samba de Janeiro - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/db/51/60/db516084-1ed1-8d41-0c39-9c6c9e087b71/cover.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/samba-de-janeiro-radio-edit/1633625407?i=1633625410"
+      "name": "Flip Reset",
+      "artist": "Kaskade & WILL K",
+      "album": "Flip Reset - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/eb/24/cf/eb24cf54-aaaa-da20-73eb-2fbc5df5bd14/703980550984.png/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/flip-reset/1539580117?i=1539580118"
     }
   ],
   "heavyRotation": [
@@ -48,6 +48,16 @@
       "moreTracks": false
     },
     {
+      "name": "Samba de Janeiro - Single",
+      "artist": "Bellini",
+      "kind": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/db/51/60/db516084-1ed1-8d41-0c39-9c6c9e087b71/cover.jpg/200x200bb.jpg",
+      "url": null,
+      "mosaic": [],
+      "trackCount": null,
+      "moreTracks": false
+    },
+    {
       "name": "Samba do Brasil (Remixes) - EP",
       "artist": "Bellini",
       "kind": "album",
@@ -56,35 +66,15 @@
       "mosaic": [],
       "trackCount": null,
       "moreTracks": false
-    },
-    {
-      "name": "Grand Plat",
-      "artist": null,
-      "kind": "playlist",
-      "artwork": null,
-      "url": "https://music.apple.com/us/playlist/grand-plat/pl.u-DdANv1BsaRjgA4V",
-      "mosaic": [
-        "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/1f/d0/b9/1fd0b9c5-3ad5-e591-b2dd-52fa8548cd31/Rocket_League_x_Monstercat_Vol.3_Art_-_Duumu.jpg/200x200bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/54/18/9c/54189c1f-21f6-843c-17bf-93556d01287c/Rocket_League_x_Monstercat_Vol.3_Art_-_Stephen_Walking.jpg/200x200bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/99/c6/a999c6f2-bf14-1573-17ab-3855b9582b00/Rocket_League_x_Monstercat_Vol.3_Art_-_Dion_Timmer.jpg/200x200bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/7c/be/d0/7cbed056-01af-8e39-2f5c-dfdf11f311fc/Rocket_League_x_Monstercat_Vol.3_Art_-_Bad_Computer.jpg/200x200bb.jpg"
-      ],
-      "trackCount": 49,
-      "moreTracks": false
     }
   ],
   "playlists": [
     {
       "name": "dd",
       "url": "https://music.apple.com/us/playlist/dd/pl.u-aZb0N5vCPbNzglM",
-      "artwork": null,
-      "mosaic": [
-        "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c9/fb/37/c9fb37f3-3693-e899-7acb-d248a53a94c2/5059366782353.jpg/200x200bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1d/ee/ce/1deeceec-16a8-4174-8c47-a76d01ce0410/7434007838886.png/200x200bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9a/55/fa/9a55fa4e-35ae-c309-10be-2b67b9d32558/190295369569.jpg/200x200bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1e/b5/3c/1eb53cd7-555f-e19b-612f-cbf59fc1b843/703980547755.png/200x200bb.jpg"
-      ],
-      "trackCount": 60,
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/7dG2C0B-DNjXSMkVONf9ug/200x200bb.jpg",
+      "mosaic": [],
+      "trackCount": 61,
       "moreTracks": false
     },
     {
@@ -98,8 +88,13 @@
     {
       "name": "feelin weeby",
       "url": "https://music.apple.com/us/playlist/feelin-weeby/pl.u-aZb0NorCPbNzglM",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/116ZdzJK4NeLDysvJX26LA/200x200bb.jpg",
-      "mosaic": [],
+      "artwork": null,
+      "mosaic": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/16/f8/40/16f84094-ff89-e08c-937f-4e136968090f/PCSP_03301.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cb/e7/4a/cbe74ac2-3dba-c282-5be6-5cc1c71ccf82/4988061912912.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/5d/27/005d27d0-7b27-193b-51a2-35ca874d8f79/AVCD-96010.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2d/6c/e4/2d6ce494-0004-7378-fc14-5094f36dab9e/4547366450453.jpg/200x200bb.jpg"
+      ],
       "trackCount": 100,
       "moreTracks": true
     },
@@ -152,5 +147,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-06T17:56:48.934Z"
+  "updatedAt": "2026-12-07T22:56:34.517Z"
 }
