@@ -1,52 +1,42 @@
 {
   "recent": [
     {
-      "name": "Are We Still Young (feat. Jessi Mason)",
-      "artist": "Grant",
-      "album": "Are We Still Young (feat. Jessi Mason) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/32/10/4c3210e7-a611-1a1e-b640-d8c31bdc2336/Grant_-_Are_We_Still_Young_feat._Jessi_Mason_Art.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/are-we-still-young-feat-jessi-mason/1236297893?i=1236297906"
+      "name": "Maybe You'll Be There",
+      "artist": "Diana Krall",
+      "album": "The Look of Love",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/0c/12/b10c12b7-c0c4-8c3f-9603-81c4f07991b1/06UMGIM15905.rgb.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/maybe-youll-be-there/1440806486?i=1440807363"
     },
     {
-      "name": "Galaxies",
-      "artist": "Protostar",
-      "album": "Galaxies - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e3/62/0a/e3620a93-fe90-e3d5-59ce-997ea85672aa/703980548011.png/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/galaxies/1504806719?i=1504806720"
+      "name": "Moving Men (feat. Mac DeMarco)",
+      "artist": "Myd",
+      "album": "Born a Loser",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/78/c1/2f/78c12f6f-6469-ebdc-5faf-2614ffb653e4/5060766769691_cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/moving-men-feat-mac-demarco/1551995868?i=1551996705"
     },
     {
-      "name": "Still",
-      "artist": "Glacier",
-      "album": "Rocket League X Monstercat Vol. 7",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/90/f2/1f/90f21fb7-7d0e-4b87-9e36-6253b17e74e4/703980551486.png/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/still/1529963142?i=1529963151"
+      "name": "Collapse",
+      "artist": "Pixel Terror & neverwaves",
+      "album": "Collapse - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1e/b5/3c/1eb53cd7-555f-e19b-612f-cbf59fc1b843/703980547755.png/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/collapse/1494046753?i=1494046755"
     },
     {
-      "name": "Chasing Clouds",
-      "artist": "Bad Computer & Danyka Nadeau",
-      "album": "Chasing Clouds - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/af/ed/89/afed89b2-4692-9a0d-6881-12027cca7758/703980548691.png/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/chasing-clouds/1514234833?i=1514234834"
+      "name": "Needle Knot (TV Anime \"Ikebukuro West Gate Park\" Opening Theme)",
+      "artist": "The Pinballs",
+      "album": "Needle Knot (TV Anime \"Ikebukuro West Gate Park\" Opening Theme) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/92/f4/4c92f477-34b0-19ee-3c60-0889543a463e/COKM-42955.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/needle-knot-tv-anime-ikebukuro-west-gate-park-opening-theme/1533630344?i=1533630345"
     },
     {
-      "name": "Flip Reset",
-      "artist": "Kaskade & WILL K",
-      "album": "Flip Reset - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/eb/24/cf/eb24cf54-aaaa-da20-73eb-2fbc5df5bd14/703980550984.png/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/flip-reset/1539580117?i=1539580118"
+      "name": "Hotarunohikari",
+      "artist": "Ikimonogakari",
+      "album": "Hajimari No Uta",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/e9/05/84e905ff-2d52-d0c3-8cd5-db7c182caae7/jacket_ESCL03356B00Z_550.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/hotarunohikari/1536260378?i=1536260385"
     }
   ],
   "heavyRotation": [
-    {
-      "name": "Tame",
-      "artist": null,
-      "kind": "playlist",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/gen/1200x1200AM.PDCXS11.jpg?c1=CFBFB6&c2=F2C199&c3=2CC9D7&c4=430200&signature=ddde8e1ef3c06d66a31182c8133cfaa478e3b4c273f3f680b6c43d61d89d4d3d&t=VGFtZQ%3D%3D&tc=000000&vkey=1",
-      "url": "https://music.apple.com/us/playlist/tame/pl.u-mJy89y4TzgblKm5",
-      "mosaic": [],
-      "trackCount": 17,
-      "moreTracks": false
-    },
     {
       "name": "Samba de Janeiro - Single",
       "artist": "Bellini",
@@ -62,6 +52,16 @@
       "artist": "Bellini",
       "kind": "album",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/ab/ff/74abffd2-ab5b-6fcd-114d-beec6cf5876d/cover.jpg/200x200bb.jpg",
+      "url": null,
+      "mosaic": [],
+      "trackCount": null,
+      "moreTracks": false
+    },
+    {
+      "name": "What Does It Take - Single",
+      "artist": "Cody Wong",
+      "kind": "album",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/49/81/8e/49818e41-95ee-ca40-e5cd-7962bd6a6e88/artwork.jpg/200x200bb.jpg",
       "url": null,
       "mosaic": [],
       "trackCount": null,
@@ -147,5 +147,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-07T22:56:34.517Z"
+  "updatedAt": "2026-12-08T21:25:16.303Z"
 }
