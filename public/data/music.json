@@ -1,39 +1,39 @@
 {
   "recent": [
     {
-      "name": "Maybe You'll Be There",
-      "artist": "Diana Krall",
-      "album": "The Look of Love",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/0c/12/b10c12b7-c0c4-8c3f-9603-81c4f07991b1/06UMGIM15905.rgb.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/maybe-youll-be-there/1440806486?i=1440807363"
+      "name": "Jetfoil",
+      "artist": "Dart",
+      "album": "Jetfoil - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c7/ce/34/c7ce3476-f26e-a736-f75f-15087da94ee3/cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/jetfoil/1571294847?i=1571294848"
     },
     {
-      "name": "Moving Men (feat. Mac DeMarco)",
-      "artist": "Myd",
-      "album": "Born a Loser",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/78/c1/2f/78c12f6f-6469-ebdc-5faf-2614ffb653e4/5060766769691_cover.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/moving-men-feat-mac-demarco/1551995868?i=1551996705"
+      "name": "Fade Away (It's a Feeling)",
+      "artist": "KETTAMA",
+      "album": "Archangel",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/de/48/abde4851-5bd2-0bfd-b7bc-ed268b7f09d0/1956.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/fade-away-its-a-feeling/1832786026?i=1832786039"
     },
     {
-      "name": "Collapse",
-      "artist": "Pixel Terror & neverwaves",
-      "album": "Collapse - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1e/b5/3c/1eb53cd7-555f-e19b-612f-cbf59fc1b843/703980547755.png/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/collapse/1494046753?i=1494046755"
+      "name": "Love & Devotion",
+      "artist": "WILL CARRIGAN.",
+      "album": "Love & Devotion",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/93/fc/7293fca0-d633-e652-0063-77d5539ec0ee/artwork.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/love-devotion/1809001783?i=1809001784"
     },
     {
-      "name": "Needle Knot (TV Anime \"Ikebukuro West Gate Park\" Opening Theme)",
-      "artist": "The Pinballs",
-      "album": "Needle Knot (TV Anime \"Ikebukuro West Gate Park\" Opening Theme) - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4c/92/f4/4c92f477-34b0-19ee-3c60-0889543a463e/COKM-42955.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/needle-knot-tv-anime-ikebukuro-west-gate-park-opening-theme/1533630344?i=1533630345"
+      "name": "I Just Can't Get Enough 2024",
+      "artist": "Herd & Fitz, Jakkob & Abigail Bailey",
+      "album": "I Just Can't Get Enough 2024 - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/13/8d/12138d81-a63e-1b61-a6aa-e643291bc331/196872132922.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/i-just-cant-get-enough-2024/1755250412?i=1755250423"
     },
     {
-      "name": "Hotarunohikari",
-      "artist": "Ikimonogakari",
-      "album": "Hajimari No Uta",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/84/e9/05/84e905ff-2d52-d0c3-8cd5-db7c182caae7/jacket_ESCL03356B00Z_550.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/hotarunohikari/1536260378?i=1536260385"
+      "name": "Free Your Mind",
+      "artist": "Prospa, Cloonee & Sybil",
+      "album": "Free Your Mind - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/eb/a6/15eba69b-6089-53a7-3106-5c7dfac97677/820200577436.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/free-your-mind/1884097801?i=1884097804"
     }
   ],
   "heavyRotation": [
@@ -48,20 +48,20 @@
       "moreTracks": false
     },
     {
-      "name": "Samba do Brasil (Remixes) - EP",
-      "artist": "Bellini",
+      "name": "What Does It Take - Single",
+      "artist": "Cody Wong",
       "kind": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/ab/ff/74abffd2-ab5b-6fcd-114d-beec6cf5876d/cover.jpg/200x200bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/49/81/8e/49818e41-95ee-ca40-e5cd-7962bd6a6e88/artwork.jpg/200x200bb.jpg",
       "url": null,
       "mosaic": [],
       "trackCount": null,
       "moreTracks": false
     },
     {
-      "name": "What Does It Take - Single",
-      "artist": "Cody Wong",
+      "name": "Samba do Brasil (Remixes) - EP",
+      "artist": "Bellini",
       "kind": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/49/81/8e/49818e41-95ee-ca40-e5cd-7962bd6a6e88/artwork.jpg/200x200bb.jpg",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/ab/ff/74abffd2-ab5b-6fcd-114d-beec6cf5876d/cover.jpg/200x200bb.jpg",
       "url": null,
       "mosaic": [],
       "trackCount": null,
@@ -147,5 +147,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-08T21:25:16.303Z"
+  "updatedAt": "2026-12-10T00:09:10.943Z"
 }
