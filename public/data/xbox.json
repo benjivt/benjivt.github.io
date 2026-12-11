@@ -5,6 +5,16 @@
   "avatar": "https://images-eds-ssl.xboxlive.com/image?url=wHwbXKif8cus8csoZ03RW3apWESZjav65Yncai8aRmVbSlZ3zqRpg1sdxEje_JmF9fbbNaw7w_DwgUNd_IsJn5GVBv01wA5OXrs.hhvueHxhB8gZS4n6AH762o_FJ3COFBsPcz_47sA9jh8UN1KZPLMCByeJhlJ9VkXQ8juUrA8-&format=png",
   "recent": [
     {
+      "name": "Fortnite",
+      "lastPlayed": "2026-12-09T10:06:28.4599817Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.32324.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.11a1fa31-2b09-42b0-9a41-c1b8119a3bc5",
+      "achievements": {
+        "earned": 0,
+        "gamerscore": 0
+      },
+      "poster": "https://store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae"
+    },
+    {
       "name": "Roblox - Xbox",
       "lastPlayed": "2026-12-07T03:11:17.5895504Z",
       "image": "https://store-images.s-microsoft.com/image/apps.64577.68327322396008232.c94c16e6-da74-4496-8e30-c6564f83c85d.9a482da9-7019-4173-be8c-1818c83d8668",
@@ -53,17 +63,7 @@
         "gamerscore": 15
       },
       "poster": "https://store-images.s-microsoft.com/image/apps.12167.66413836855496638.93b02bdd-ae92-406f-bbed-442e800bb4ce.4d51f3f9-8ed3-464d-93b6-9f447ca86201"
-    },
-    {
-      "name": "Fortnite",
-      "lastPlayed": "2026-12-07T02:03:04.6798502Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.32324.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.11a1fa31-2b09-42b0-9a41-c1b8119a3bc5",
-      "achievements": {
-        "earned": 0,
-        "gamerscore": 0
-      },
-      "poster": "https://store-images.s-microsoft.com/image/apps.35107.70702278257994163.557d3957-ee83-46b3-8b3d-29aed65fd4dc.6dde1b42-173d-4ac7-a7bd-79fbddd312ae"
     }
   ],
-  "updatedAt": "2026-12-08T21:25:12.164Z"
+  "updatedAt": "2026-12-11T02:41:18.098Z"
 }

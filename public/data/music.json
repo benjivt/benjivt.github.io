@@ -1,6 +1,13 @@
 {
   "recent": [
     {
+      "name": "I Need You",
+      "artist": "TWOFACED & Nikita W",
+      "album": "I Need You - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/5e/e7/a25ee7f4-de7d-44ac-b347-27c08c8b5ddf/25UM1IM54259.rgb.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/i-need-you/1845159886?i=1845159888"
+    },
+    {
       "name": "Jetfoil",
       "artist": "Dart",
       "album": "Jetfoil - Single",
@@ -27,13 +34,6 @@
       "album": "I Just Can't Get Enough 2024 - Single",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/13/8d/12138d81-a63e-1b61-a6aa-e643291bc331/196872132922.jpg/200x200bb.jpg",
       "url": "https://music.apple.com/us/album/i-just-cant-get-enough-2024/1755250412?i=1755250423"
-    },
-    {
-      "name": "Free Your Mind",
-      "artist": "Prospa, Cloonee & Sybil",
-      "album": "Free Your Mind - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/eb/a6/15eba69b-6089-53a7-3106-5c7dfac97677/820200577436.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/free-your-mind/1884097801?i=1884097804"
     }
   ],
   "heavyRotation": [
@@ -147,5 +147,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-10T00:09:10.943Z"
+  "updatedAt": "2026-12-11T02:41:21.315Z"
 }
