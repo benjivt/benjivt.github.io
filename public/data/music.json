@@ -1,42 +1,52 @@
 {
   "recent": [
     {
-      "name": "I Need You",
-      "artist": "TWOFACED & Nikita W",
-      "album": "I Need You - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/5e/e7/a25ee7f4-de7d-44ac-b347-27c08c8b5ddf/25UM1IM54259.rgb.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/i-need-you/1845159886?i=1845159888"
+      "name": "Loos",
+      "artist": "Ari Bald",
+      "album": "Loos - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/af/97/17af972d-681d-8b3b-f9e8-1442ef89a5ea/3616845703999_Cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/loos/1863923539?i=1863923542"
     },
     {
-      "name": "Jetfoil",
-      "artist": "Dart",
-      "album": "Jetfoil - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c7/ce/34/c7ce3476-f26e-a736-f75f-15087da94ee3/cover.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/jetfoil/1571294847?i=1571294848"
+      "name": "Two Hearts On The Line",
+      "artist": "Bryant BRX",
+      "album": "Two Hearts On The Line - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d3/de/95/d3de9517-954d-8310-26e6-070a0edd1dec/7316476951207_cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/two-hearts-on-the-line/1763364886?i=1763364887"
     },
     {
-      "name": "Fade Away (It's a Feeling)",
-      "artist": "KETTAMA",
-      "album": "Archangel",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ab/de/48/abde4851-5bd2-0bfd-b7bc-ed268b7f09d0/1956.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/fade-away-its-a-feeling/1832786026?i=1832786039"
+      "name": "Free Your Mind",
+      "artist": "Prospa, Cloonee & Sybil",
+      "album": "Free Your Mind - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/eb/a6/15eba69b-6089-53a7-3106-5c7dfac97677/820200577436.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/free-your-mind/1884097801?i=1884097804"
     },
     {
-      "name": "Love & Devotion",
-      "artist": "WILL CARRIGAN.",
-      "album": "Love & Devotion",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/72/93/fc/7293fca0-d633-e652-0063-77d5539ec0ee/artwork.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/love-devotion/1809001783?i=1809001784"
+      "name": "Final Lap (Radio Edit)",
+      "artist": "Bryant BRX",
+      "album": "Final Lap (pack) - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/fa/35/57fa35a9-238c-cb66-2229-a9a1f903d80b/199257295205_cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/final-lap-radio-edit/1807583792?i=1807583793"
     },
     {
-      "name": "I Just Can't Get Enough 2024",
-      "artist": "Herd & Fitz, Jakkob & Abigail Bailey",
-      "album": "I Just Can't Get Enough 2024 - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/13/8d/12138d81-a63e-1b61-a6aa-e643291bc331/196872132922.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/i-just-cant-get-enough-2024/1755250412?i=1755250423"
+      "name": "Eatin' Good",
+      "artist": "Woodcamp",
+      "album": "Eatin' Good - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/b8/dc/f0b8dc25-3bf0-bda8-eda3-7934b31faf00/0609137084022.png/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/eatin-good/1888414156?i=1888414157"
     }
   ],
   "heavyRotation": [
+    {
+      "name": "House",
+      "artist": null,
+      "kind": "playlist",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/gen/1200x1200AM.PDCXS14.jpg?c1=9DF2C8&c2=40FF7F&c3=00B300&c4=004000&signature=b974799cb345a8fdd92463f3bb3a20f35acee11f93121cf5dc32253f145ddc29&t=SG91c2U%3D&tc=FFFFFF&vkey=1",
+      "url": null,
+      "mosaic": [],
+      "trackCount": null,
+      "moreTracks": false
+    },
     {
       "name": "Samba de Janeiro - Single",
       "artist": "Bellini",
@@ -52,16 +62,6 @@
       "artist": "Cody Wong",
       "kind": "album",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/49/81/8e/49818e41-95ee-ca40-e5cd-7962bd6a6e88/artwork.jpg/200x200bb.jpg",
-      "url": null,
-      "mosaic": [],
-      "trackCount": null,
-      "moreTracks": false
-    },
-    {
-      "name": "Samba do Brasil (Remixes) - EP",
-      "artist": "Bellini",
-      "kind": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/ab/ff/74abffd2-ab5b-6fcd-114d-beec6cf5876d/cover.jpg/200x200bb.jpg",
       "url": null,
       "mosaic": [],
       "trackCount": null,
@@ -147,5 +147,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-12T02:32:58.139Z"
+  "updatedAt": "2026-12-13T01:13:52.598Z"
 }
