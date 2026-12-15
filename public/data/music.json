@@ -72,8 +72,13 @@
     {
       "name": "dd",
       "url": "https://music.apple.com/us/playlist/dd/pl.u-aZb0N5vCPbNzglM",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/7dG2C0B-DNjXSMkVONf9ug/200x200bb.jpg",
-      "mosaic": [],
+      "artwork": null,
+      "mosaic": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c9/fb/37/c9fb37f3-3693-e899-7acb-d248a53a94c2/5059366782353.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1d/ee/ce/1deeceec-16a8-4174-8c47-a76d01ce0410/7434007838886.png/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9a/55/fa/9a55fa4e-35ae-c309-10be-2b67b9d32558/190295369569.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1e/b5/3c/1eb53cd7-555f-e19b-612f-cbf59fc1b843/703980547755.png/200x200bb.jpg"
+      ],
       "trackCount": 61,
       "moreTracks": false
     },
@@ -147,5 +152,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-14T01:00:36.128Z"
+  "updatedAt": "2026-12-15T06:43:45.366Z"
 }
