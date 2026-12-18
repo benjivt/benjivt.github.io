@@ -5,8 +5,28 @@
   "avatar": "https://images-eds-ssl.xboxlive.com/image?url=wHwbXKif8cus8csoZ03RW3apWESZjav65Yncai8aRmVbSlZ3zqRpg1sdxEje_JmF9fbbNaw7w_DwgUNd_IsJn5GVBv01wA5OXrs.hhvueHxhB8gZS4n6AH762o_FJ3COFBsPcz_47sA9jh8UN1KZPLMCByeJhlJ9VkXQ8juUrA8-&format=png",
   "recent": [
     {
+      "name": "Rocket League",
+      "lastPlayed": "2026-12-18T07:10:16.182449Z",
+      "image": "https://images-eds-ssl.xboxlive.com/image?url=z951ykn43p4FqWbbFvR2Ec.8vbDhj8G2Xe7JngaTToBAInhxUS6pI0HjtmvshPyKDkVHrUDhZKzJcwW3NjVPQbsnBbwZuLVYoY1egdGD7FkJS4ToBe4ySI21eRMMlIG6aPnaVZHHYFP8sF6Tv33Y6Q--",
+      "achievements": {
+        "earned": 0,
+        "gamerscore": 0
+      },
+      "poster": "https://store-images.s-microsoft.com/image/apps.57917.65187692735347017.cfcf06d0-506a-450c-833b-93f1ec288265.b7e566c6-e6c9-473e-bb7b-4f00cbbd00bc"
+    },
+    {
+      "name": "SpeedRunners 2: King of Speed",
+      "lastPlayed": "2026-12-18T06:41:59.6934865Z",
+      "image": "https://store-images.s-microsoft.com/image/apps.25269.14327242010981927.a5495c37-2e09-4b3f-82a1-e015a8eb734a.9945ab02-07e9-4a94-b073-d0397a277c86",
+      "achievements": {
+        "earned": 27,
+        "gamerscore": 780
+      },
+      "poster": "https://store-images.s-microsoft.com/image/apps.34223.14327242010981927.a5495c37-2e09-4b3f-82a1-e015a8eb734a.ba1ba654-43f4-494c-af69-2f04015448e2"
+    },
+    {
       "name": "Fortnite",
-      "lastPlayed": "2026-12-17T04:16:48.369774Z",
+      "lastPlayed": "2026-12-18T06:32:01.342988Z",
       "image": "https://images-eds-ssl.xboxlive.com/image?url=z951ykn43p4FqWbbFvR2Ec.8vbDhj8G2Xe7JngaTToBAInhxUS6pI0HjtmvshPyKCB3alJytYHGIZsLUJrmN8QT_2ohWBE_lG5Og8nsh1WfNUYdjHmblkTD8GaYMsEuMrxRkx0nFUU3i1eJPWI77uA--",
       "achievements": {
         "earned": 0,
@@ -43,27 +63,7 @@
         "gamerscore": 0
       },
       "poster": null
-    },
-    {
-      "name": "League of Legends",
-      "lastPlayed": "2026-12-14T03:35:25.6324709Z",
-      "image": "https://images-eds-ssl.xboxlive.com/image?url=z951ykn43p4FqWbbFvR2Ec.8vbDhj8G2Xe7JngaTToBAInhxUS6pI0HjtmvshPyKz64YKUjhUG8sB5BXdq4ic5qq9rMmzcydoR5fhrCD9AIqJdfs8hQ9VYOwIG206kxWvv2bdpX_EGD36J9XznwIXQ--",
-      "achievements": {
-        "earned": 0,
-        "gamerscore": 0
-      },
-      "poster": null
-    },
-    {
-      "name": "SpeedRunners 2: King of Speed",
-      "lastPlayed": "2026-12-14T01:13:55.4796777Z",
-      "image": "https://store-images.s-microsoft.com/image/apps.25269.14327242010981927.a5495c37-2e09-4b3f-82a1-e015a8eb734a.9945ab02-07e9-4a94-b073-d0397a277c86",
-      "achievements": {
-        "earned": 27,
-        "gamerscore": 780
-      },
-      "poster": "https://store-images.s-microsoft.com/image/apps.34223.14327242010981927.a5495c37-2e09-4b3f-82a1-e015a8eb734a.ba1ba654-43f4-494c-af69-2f04015448e2"
     }
   ],
-  "updatedAt": "2026-12-17T15:50:41.800Z"
+  "updatedAt": "2026-12-18T15:48:07.362Z"
 }
