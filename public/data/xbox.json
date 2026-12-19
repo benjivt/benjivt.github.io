@@ -5,6 +5,16 @@
   "avatar": "https://images-eds-ssl.xboxlive.com/image?url=wHwbXKif8cus8csoZ03RW3apWESZjav65Yncai8aRmVbSlZ3zqRpg1sdxEje_JmF9fbbNaw7w_DwgUNd_IsJn5GVBv01wA5OXrs.hhvueHxhB8gZS4n6AH762o_FJ3COFBsPcz_47sA9jh8UN1KZPLMCByeJhlJ9VkXQ8juUrA8-&format=png",
   "recent": [
     {
+      "name": "Minecraft",
+      "lastPlayed": "2026-12-19T05:58:06.3187037Z",
+      "image": "https://images-eds-ssl.xboxlive.com/image?url=z951ykn43p4FqWbbFvR2Ec.8vbDhj8G2Xe7JngaTToBAInhxUS6pI0HjtmvshPyKpwWTprHeUG2HfG4pmZEwqG1NSq4NmJCkpdYNX7I2_MZnlEj2Siz53v7pgxrHSPY2jzHMeYk2oJm_0PtqfvgsMw--",
+      "achievements": {
+        "earned": 0,
+        "gamerscore": 0
+      },
+      "poster": "https://store-images.s-microsoft.com/image/apps.17382.13510798885735219.9735d495-578c-4a4c-b892-3eb3a780b3a0.d3792486-cf98-40c0-a2c1-d6443f0e2b70"
+    },
+    {
       "name": "Rocket League",
       "lastPlayed": "2026-12-18T07:10:16.182449Z",
       "image": "https://images-eds-ssl.xboxlive.com/image?url=z951ykn43p4FqWbbFvR2Ec.8vbDhj8G2Xe7JngaTToBAInhxUS6pI0HjtmvshPyKDkVHrUDhZKzJcwW3NjVPQbsnBbwZuLVYoY1egdGD7FkJS4ToBe4ySI21eRMMlIG6aPnaVZHHYFP8sF6Tv33Y6Q--",
@@ -53,17 +63,7 @@
         "gamerscore": 285
       },
       "poster": "https://store-images.s-microsoft.com/image/apps.30472.13966330883349940.9a0bbc3f-3231-4a17-ab16-55eb671f1755.d9aecc85-6637-4e56-a359-009944a02940"
-    },
-    {
-      "name": "Aim Lab",
-      "lastPlayed": "2026-12-14T05:39:38.5661086Z",
-      "image": null,
-      "achievements": {
-        "earned": 0,
-        "gamerscore": 0
-      },
-      "poster": null
     }
   ],
-  "updatedAt": "2026-12-18T15:48:07.362Z"
+  "updatedAt": "2026-12-19T15:00:45.184Z"
 }

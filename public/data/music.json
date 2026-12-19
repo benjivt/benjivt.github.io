@@ -1,39 +1,39 @@
 {
   "recent": [
     {
+      "name": "Loos",
+      "artist": "Ari Bald",
+      "album": "Loos - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/17/af/97/17af972d-681d-8b3b-f9e8-1442ef89a5ea/3616845703999_Cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/loos/1863923539?i=1863923542"
+    },
+    {
+      "name": "Stylin'",
+      "artist": "Club Angel",
+      "album": "Stylin' - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/3d/2d/43/3d2d4354-341f-47b5-34a5-3e7a581b1954/9332727126871_cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/stylin/1702175422?i=1702175434"
+    },
+    {
+      "name": "I Need You",
+      "artist": "TWOFACED & Nikita W",
+      "album": "I Need You - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/5e/e7/a25ee7f4-de7d-44ac-b347-27c08c8b5ddf/25UM1IM54259.rgb.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/i-need-you/1845159886?i=1845159888"
+    },
+    {
+      "name": "Non Stop Pop",
+      "artist": "Pavlovich",
+      "album": "Non Stop Pop - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/95/87/87/9587873c-c90e-ab3d-49b6-301e37b5f41b/artwork.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/non-stop-pop/1730752209?i=1730752210"
+    },
+    {
       "name": "4LIFE",
       "artist": "Lemtom & Flat 22",
       "album": "FLAT 22 vol. 002: Back to the Grooves ... - EP",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/49/20/c049204b-f562-9d11-2a05-59870f4fb557/1082362.jpg/200x200bb.jpg",
       "url": "https://music.apple.com/us/album/4life/6768380736?i=6768380741"
-    },
-    {
-      "name": "Body",
-      "artist": "Lance Savali",
-      "album": "Body - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/1e/bc/3d1ebce9-4bdb-170e-03cb-b492ffdfd21a/26UMGIM24473.rgb.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/body/1883555465?i=1883555466"
-    },
-    {
-      "name": "Eatin' Good",
-      "artist": "Woodcamp",
-      "album": "Eatin' Good - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/b8/dc/f0b8dc25-3bf0-bda8-eda3-7934b31faf00/0609137084022.png/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/eatin-good/1888414156?i=1888414157"
-    },
-    {
-      "name": "Devotion",
-      "artist": "Lance Savali",
-      "album": "Devotion - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/24/11/3c2411f7-3744-df75-2217-ecec79fa163c/24UM1IM35725.rgb.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/devotion/1786253712?i=1786253713"
-    },
-    {
-      "name": "Free Your Mind",
-      "artist": "Prospa, Cloonee & Sybil",
-      "album": "Free Your Mind - Single",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/15/eb/a6/15eba69b-6089-53a7-3106-5c7dfac97677/820200577436.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/free-your-mind/1884097801?i=1884097804"
     }
   ],
   "heavyRotation": [
@@ -69,6 +69,19 @@
     }
   ],
   "playlists": [
+    {
+      "name": "oldies",
+      "url": "https://music.apple.com/us/playlist/oldies/pl.u-38oWrYysPmvq1lD",
+      "artwork": null,
+      "mosaic": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/91/65/d19165c1-ca56-4ab1-d7ab-5e5f073445fd/06UMGIM13857.rgb.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/95/32/d4/9532d4e2-44db-79c1-abd0-14c6cf99f1d3/886444372596.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/64/ab/bc/64abbc66-b724-1ca1-68e5-afafbb2b9f2e/603497888283.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/99/d8/1a99d83b-8949-029b-302b-ec6b62689b4e/886443461536.jpg/200x200bb.jpg"
+      ],
+      "trackCount": 70,
+      "moreTracks": false
+    },
     {
       "name": "dd",
       "url": "https://music.apple.com/us/playlist/dd/pl.u-aZb0N5vCPbNzglM",
@@ -137,15 +150,7 @@
       "mosaic": [],
       "trackCount": 10,
       "moreTracks": false
-    },
-    {
-      "name": "AW",
-      "url": "https://music.apple.com/us/playlist/aw/pl.u-76oN9RMTWVkZmAX",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/gen/200x200AM.PDCXS11.jpg?c1=EDE1D1&c2=FFBB61&c3=48FFF8&c4=332424&signature=09c20f674f8cd301ec7b9cd6a5f6a93c7bd15f119ad3e9a95f90e4cc7dd1edd8&t=QVc%3D&tc=000000&vkey=1",
-      "mosaic": [],
-      "trackCount": 13,
-      "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-18T15:48:12.476Z"
+  "updatedAt": "2026-12-19T15:00:48.996Z"
 }
