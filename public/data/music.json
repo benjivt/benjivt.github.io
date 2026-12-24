@@ -1,39 +1,39 @@
 {
   "recent": [
     {
-      "name": "Tú Con Él",
-      "artist": "Frankie Ruiz",
-      "album": "El Papá de la Salsa",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0b/f2/64/0bf264c6-6614-0090-f930-b535e1f0f3da/19UMGIM78701.rgb.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/t%C3%BA-con-%C3%A9l/1478922213?i=1478922494"
+      "name": "Can We Talk",
+      "artist": "Tevin Campbell",
+      "album": "I'm Ready",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/55/35/b955356d-727f-4dd4-f0c0-e006a759b30b/mzi.kkxaxrcn.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/can-we-talk/321975623?i=321975626"
     },
     {
-      "name": "Oye Lo",
-      "artist": "Poncho Sanchez",
-      "album": "Soul of the Conga",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/21/4d/71/214d71f9-73e9-5b3d-81e3-9bbde622192d/00013431489429.rgb.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/oye-lo/1443802493?i=1443802499"
+      "name": "Another One Bites the Dust",
+      "artist": "Queen",
+      "album": "The Game (Deluxe Edition)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bb/d4/75/bbd475e4-71ce-65d3-f622-e212b0dc9ecb/14DMGIM05605.rgb.jpg/200x200bb.jpg",
+      "url": null
     },
     {
-      "name": "Soul Bourgeoisie",
-      "artist": "Poncho Sanchez",
-      "album": "Trane's Delight",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f2/90/08/f290082b-c547-2317-7f97-121b8e1b3d3f/19CRGIM11485.rgb.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/soul-bourgeoisie/1473990489?i=1473990490"
+      "name": "Sweet Dreams (Are Made of This)",
+      "artist": "Eurythmics",
+      "album": "Sweet Dreams (Are Made of This) [Deluxe Edition]",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ad/d3/3d/add33dea-0a4d-9509-643b-939ba6735733/dj.vpugapfp.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/sweet-dreams-are-made-of-this/207056852?i=207057617"
     },
     {
-      "name": "Brujeria",
-      "artist": "El Gran Combo de Puerto Rico",
-      "album": "Aqui No Se Siente Nadie (Remastered)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/25/87/e5/2587e5b0-b22b-f971-cb23-13381790d852/dj.nwovtbjq.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/brujeria/280795281?i=280795362"
+      "name": "Careless Whisper",
+      "artist": "George Michael",
+      "album": "Make It Big",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ee/49/ac/ee49accc-78bd-bcdb-1aff-c40c1ac3ccc4/074643959520.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/careless-whisper/193084944?i=193085066"
     },
     {
-      "name": "Bemba Colorá (Live)",
-      "artist": "Fania All-Stars & Celia Cruz",
-      "album": "Greatest Hits",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/09/b2/f8/09b2f812-84e0-7bfd-746e-6af0307f359e/18CRGIM08498.rgb.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/bemba-color%C3%A1-live/1466316560?i=1466316563"
+      "name": "Little L",
+      "artist": "Jamiroquai",
+      "album": "A Funk Odyssey",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/93/11/41/9311418f-b406-1dce-c2f4-d1175fe9ae45/696998595422.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/little-l/203132910?i=203132999"
     }
   ],
   "heavyRotation": [
@@ -72,13 +72,8 @@
     {
       "name": "oldies",
       "url": "https://music.apple.com/us/playlist/oldies/pl.u-38oWrYysPmvq1lD",
-      "artwork": null,
-      "mosaic": [
-        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/91/65/d19165c1-ca56-4ab1-d7ab-5e5f073445fd/06UMGIM13857.rgb.jpg/200x200bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/95/32/d4/9532d4e2-44db-79c1-abd0-14c6cf99f1d3/886444372596.jpg/200x200bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/64/ab/bc/64abbc66-b724-1ca1-68e5-afafbb2b9f2e/603497888283.jpg/200x200bb.jpg",
-        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1a/99/d8/1a99d83b-8949-029b-302b-ec6b62689b4e/886443461536.jpg/200x200bb.jpg"
-      ],
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/EyQAc7BjPGn4xIv0b1WtAQ/200x200bb.jpg",
+      "mosaic": [],
       "trackCount": 70,
       "moreTracks": false
     },
@@ -106,8 +101,13 @@
     {
       "name": "feelin weeby",
       "url": "https://music.apple.com/us/playlist/feelin-weeby/pl.u-aZb0NorCPbNzglM",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/116ZdzJK4NeLDysvJX26LA/200x200bb.jpg",
-      "mosaic": [],
+      "artwork": null,
+      "mosaic": [
+        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/16/f8/40/16f84094-ff89-e08c-937f-4e136968090f/PCSP_03301.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/cb/e7/4a/cbe74ac2-3dba-c282-5be6-5cc1c71ccf82/4988061912912.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/5d/27/005d27d0-7b27-193b-51a2-35ca874d8f79/AVCD-96010.jpg/200x200bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2d/6c/e4/2d6ce494-0004-7378-fc14-5094f36dab9e/4547366450453.jpg/200x200bb.jpg"
+      ],
       "trackCount": 100,
       "moreTracks": true
     },
@@ -152,5 +152,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-23T16:41:20.486Z"
+  "updatedAt": "2026-12-24T16:33:36.327Z"
 }
