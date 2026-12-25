@@ -1,6 +1,13 @@
 {
   "recent": [
     {
+      "name": "Starlight",
+      "artist": "The Supermen Lovers & Mani Hoffman",
+      "album": "The Player",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/a5/02/14a502ad-f16f-21db-73e9-87659243f420/25UMGIM46742.rgb.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/starlight/1814875420?i=1814875835"
+    },
+    {
       "name": "Can We Talk",
       "artist": "Tevin Campbell",
       "album": "I'm Ready",
@@ -27,13 +34,6 @@
       "album": "Make It Big",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ee/49/ac/ee49accc-78bd-bcdb-1aff-c40c1ac3ccc4/074643959520.jpg/200x200bb.jpg",
       "url": "https://music.apple.com/us/album/careless-whisper/193084944?i=193085066"
-    },
-    {
-      "name": "Little L",
-      "artist": "Jamiroquai",
-      "album": "A Funk Odyssey",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/93/11/41/9311418f-b406-1dce-c2f4-d1175fe9ae45/696998595422.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/little-l/203132910?i=203132999"
     }
   ],
   "heavyRotation": [
@@ -48,20 +48,20 @@
       "moreTracks": false
     },
     {
+      "name": "💃🏻🕺🏽",
+      "artist": null,
+      "kind": "playlist",
+      "artwork": "https://store-032.blobstore.apple.com/sq-mq-us-032-000002/e0/35/93/e0359327-fece-6c4d-1af9-ffa041c3962d/image?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261225T163756Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Credential=MKIAJC19DXS75RV205ZP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=38c5bd6d0dcb0b57a1dc7a8a20ba045b651fda07a6b92f2d3725ab2ed33bbd97",
+      "url": "https://music.apple.com/us/playlist/pl.u-9N9L1LJIx5joDME",
+      "mosaic": [],
+      "trackCount": 62,
+      "moreTracks": false
+    },
+    {
       "name": "Samba de Janeiro - Single",
       "artist": "Bellini",
       "kind": "album",
       "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/db/51/60/db516084-1ed1-8d41-0c39-9c6c9e087b71/cover.jpg/200x200bb.jpg",
-      "url": null,
-      "mosaic": [],
-      "trackCount": null,
-      "moreTracks": false
-    },
-    {
-      "name": "What Does It Take - Single",
-      "artist": "Cody Wong",
-      "kind": "album",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/49/81/8e/49818e41-95ee-ca40-e5cd-7962bd6a6e88/artwork.jpg/200x200bb.jpg",
       "url": null,
       "mosaic": [],
       "trackCount": null,
@@ -152,5 +152,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-24T16:33:36.327Z"
+  "updatedAt": "2026-12-25T16:37:59.763Z"
 }
