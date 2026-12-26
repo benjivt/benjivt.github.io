@@ -1,39 +1,39 @@
 {
   "recent": [
     {
-      "name": "Starlight",
-      "artist": "The Supermen Lovers & Mani Hoffman",
-      "album": "The Player",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/a5/02/14a502ad-f16f-21db-73e9-87659243f420/25UMGIM46742.rgb.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/starlight/1814875420?i=1814875835"
+      "name": "Sonero (feat. Johnny Pacheco)",
+      "artist": "Sonora Ponceña",
+      "album": "50 Aniversario, Vol.2",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music/4d/80/13/mzi.bkdlhrje.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/sonero-feat-johnny-pacheco/366089266?i=366089391"
     },
     {
-      "name": "Can We Talk",
-      "artist": "Tevin Campbell",
-      "album": "I'm Ready",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b9/55/35/b955356d-727f-4dd4-f0c0-e006a759b30b/mzi.kkxaxrcn.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/can-we-talk/321975623?i=321975626"
+      "name": "De La Street",
+      "artist": "Habstrakt",
+      "album": "De La Street - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/23/1e/ac/231eacb0-90e0-bfc8-91e2-19ac44d090a0/cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/de-la-street/1468407604?i=1468407606"
     },
     {
-      "name": "Another One Bites the Dust",
-      "artist": "Queen",
-      "album": "The Game (Deluxe Edition)",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bb/d4/75/bbd475e4-71ce-65d3-f622-e212b0dc9ecb/14DMGIM05605.rgb.jpg/200x200bb.jpg",
-      "url": null
+      "name": "Last Christmas (Single Version)",
+      "artist": "Wham!",
+      "album": "Last Christmas - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/eb/4a/f9/eb4af984-fc68-56ab-7b89-1d070c04e1dd/5099765318524.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/last-christmas-single-version/202117886?i=202117984"
     },
     {
-      "name": "Sweet Dreams (Are Made of This)",
-      "artist": "Eurythmics",
-      "album": "Sweet Dreams (Are Made of This) [Deluxe Edition]",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/ad/d3/3d/add33dea-0a4d-9509-643b-939ba6735733/dj.vpugapfp.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/sweet-dreams-are-made-of-this/207056852?i=207057617"
+      "name": "Samba de Janeiro (Radio Edit)",
+      "artist": "Bellini",
+      "album": "Samba de Janeiro - Single",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/db/51/60/db516084-1ed1-8d41-0c39-9c6c9e087b71/cover.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/samba-de-janeiro-radio-edit/1633625407?i=1633625410"
     },
     {
-      "name": "Careless Whisper",
-      "artist": "George Michael",
-      "album": "Make It Big",
-      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ee/49/ac/ee49accc-78bd-bcdb-1aff-c40c1ac3ccc4/074643959520.jpg/200x200bb.jpg",
-      "url": "https://music.apple.com/us/album/careless-whisper/193084944?i=193085066"
+      "name": "Sabor Sabor (feat. Tito Puente, Eddie Palmieri & Ricardo \"Richie\" Ray) [Live]",
+      "artist": "Fania All-Stars",
+      "album": "Live at the Red Garter, Vol. 1 (Live)",
+      "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e9/3e/e6/e93ee627-966f-f2f5-f92f-c53654009b5a/19CRGIM10161.rgb.jpg/200x200bb.jpg",
+      "url": "https://music.apple.com/us/album/sabor-sabor-feat-tito-puente-eddie-palmieri-ricardo/1465809937?i=1465810283"
     }
   ],
   "heavyRotation": [
@@ -51,7 +51,7 @@
       "name": "💃🏻🕺🏽",
       "artist": null,
       "kind": "playlist",
-      "artwork": "https://store-032.blobstore.apple.com/sq-mq-us-032-000002/e0/35/93/e0359327-fece-6c4d-1af9-ffa041c3962d/image?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261225T163756Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Credential=MKIAJC19DXS75RV205ZP%2F20261225%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=38c5bd6d0dcb0b57a1dc7a8a20ba045b651fda07a6b92f2d3725ab2ed33bbd97",
+      "artwork": "https://store-032.blobstore.apple.com/sq-mq-us-032-000002/e0/35/93/e0359327-fece-6c4d-1af9-ffa041c3962d/image?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Date=20261226T154357Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Credential=MKIAJC19DXS75RV205ZP%2F20261226%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Signature=80c2984af386552d361b072550bf84b903cda892d96cdbf3a577d6f7c1a9fcf4",
       "url": "https://music.apple.com/us/playlist/pl.u-9N9L1LJIx5joDME",
       "mosaic": [],
       "trackCount": 62,
@@ -152,5 +152,5 @@
       "moreTracks": false
     }
   ],
-  "updatedAt": "2026-12-25T16:37:59.763Z"
+  "updatedAt": "2026-12-26T15:44:02.410Z"
 }
